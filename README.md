@@ -4,8 +4,8 @@ Python developer focused on quantitative finance, risk systems, and treasury inf
 
 ## What I work on
 
-- **Margin models** — design, calibration, and methodology for margin and collateral frameworks; shock calibration, model validation, and parameter governance
-- **Risk & Treasury** — market risk, credit risk, liquidity risk, and treasury risk systems
+- **Risk & Treasury** — market risk, credit risk, liquidity, and treasury risk systems
+- **Margin models** — model design, shock calibration, and methodology
 - **Quant systems** — pricing models, derivatives, yield curves, and cashflow analytics
 - **Data pipelines** — high-performance data processing for financial datasets (contributor to [Polars](https://github.com/pola-rs/polars))
 

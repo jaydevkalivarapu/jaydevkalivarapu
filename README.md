@@ -1,6 +1,6 @@
 # Jaydev Kalivarapu
 
-Python developer focused on quantitative finance, risk systems, and treasury infrastructure.
+Python developer with deep expertise in risk, treasury, and margin models.
 
 ## What I work on
 

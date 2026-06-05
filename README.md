@@ -11,7 +11,8 @@ Python developer with deep expertise in risk, treasury, and margin models.
 
 ## Stack
 
-**Core:** Python · Rust · SQL  
+**Core:** Python · SQL  
+**Intermediate:** Rust · Java  
 **Quant/Finance:** NumPy · Pandas · Polars · SciPy  
 **Infrastructure:** REST APIs · CLI tooling · data pipelines
 
